@@ -2,9 +2,8 @@
 
 Sets hot cues and memory cues in Rekordbox from each track's beat grid and audio.
 
-**Experimental.** The rules were tuned on one DJ's house library and only a handful of
-tracks have been checked by ear. It writes directly to Rekordbox's database. Try it on a
-few tracks first. It does cues only: no key or energy detection.
+**Experimental.** The rules were tuned on my own library. I've checked quite a few by hand, but not hundreds. It writes directly to Rekordbox's database. Try it on a
+few tracks first. It does cues only. I'm still playing to see if I can tune the key detection.
 
 | Slot | Where |
 |------|-------|
