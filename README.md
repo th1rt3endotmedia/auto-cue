@@ -54,7 +54,7 @@ library to that moment.
 
 ## Credits
 
-The idea came from a reel by engineermegs. Database access is by
+The idea came from a reel by [engineermegs](https://www.instagram.com/engineermegs/). Database access is by
 [pyrekordbox](https://github.com/dylanljones/pyrekordbox).
 
 Not affiliated with or endorsed by AlphaTheta (Rekordbox) or Mixed In Key.
